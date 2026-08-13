@@ -14,6 +14,7 @@ dependencies = [
 
     # pathology
     "openslide-python>=1.4",
+    "openslide-bin",
 
     # images
     "Pillow>=11",
