@@ -1,0 +1,12 @@
+# Pycache
+__pycache__/
+
+# arquivos gerados pelo vscoe
+.vscode/
+.pytest_cache/
+
+# uv
+.venv
+
+# build artifacts
+*.egg-info/
